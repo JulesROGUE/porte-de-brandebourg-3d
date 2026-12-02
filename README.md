@@ -21,7 +21,7 @@
 
 Le défi : reproduire un monument que tout le monde reconnaît au premier coup d'œil **uniquement en code**, avec l'aide de l'IA. Pas de fichier `.glb`, pas de photo plaquée : chaque colonne, chaque triglyphe et chaque cheval du quadrige est construit avec les géométries de Three.js (boîtes, cylindres, profils de révolution, formes extrudées) et quelques textures dessinées en code dans un `<canvas>`.
 
-Pour rester fidèle, le modèle a été **calé sur des images de référence réelles** (Wikimedia Commons) : une vue de face, une vue aérienne, un gros plan du quadrige, deux vues depuis l'ouest et une coupe ancienne. Les cotes publiées (hauteur, largeur, colonnes, passages) viennent de Wikipédia et de Structurae ; le reste a été mesuré sur les photos.
+Pour rester fidèle, le modèle a été **calé sur des images de référence réelles** (Wikimedia Commons) : une vue de face, une vue aérienne, un gros plan du quadrige, des vues depuis l'ouest et une coupe ancienne. Les cotes publiées (hauteur, largeur, colonnes, passages) viennent de Wikipédia et de Structurae ; le reste a été mesuré sur les photos.
 
 Le résultat : une petite application de bureau (Electron) où l'on tourne autour de la porte, change de point de vue et passe du jour à la nuit.
 
@@ -84,17 +84,17 @@ Le rendu se fait **à la demande** : aucune boucle d'animation ne tourne quand l
 
 Tous les fichiers sont sur la page [Releases](https://github.com/JulesROGUE/porte-de-brandebourg-3d/releases/latest).
 
-**Windows** : téléchargez l'exécutable portable `…-portable.exe` et lancez-le, sans installation. L'exécutable n'est pas signé : si Windows SmartScreen s'affiche, cliquez sur « Informations complémentaires » puis « Exécuter quand même ».
+**Windows** : téléchargez l'exécutable portable `Porte.de.Brandebourg.3D-1.0.0-portable.exe` et lancez-le, sans installation. L'exécutable n'est pas signé : si Windows SmartScreen s'affiche, cliquez sur « Informations complémentaires » puis « Exécuter quand même ».
 
 **Linux** :
 
 ```bash
-# AppImage
-chmod +x Porte*.AppImage
-./Porte*.AppImage
+# AppImage (toutes distributions)
+chmod +x Porte.de.Brandebourg.3D-1.0.0-linux-x86_64.AppImage
+./Porte.de.Brandebourg.3D-1.0.0-linux-x86_64.AppImage
 
 # ou paquet .deb (Debian, Ubuntu…)
-sudo apt install ./porte-de-brandebourg-3d_*.deb
+sudo apt install ./Porte.de.Brandebourg.3D-1.0.0-linux-amd64.deb
 ```
 
 ## Développement
